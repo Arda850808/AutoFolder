@@ -30,7 +30,7 @@ Dosyalarinizi otomatik olarak uygun klasorlere duzenleyen, hafif ve bagimsiz bir
 
 1. Bu repoyu indirin veya klonlayin:
    ```
-   git clone https://github.com/KULLANICI_ADI/AutoFolder.git
+   git clone https://github.com/Arda850808/AutoFolder
    ```
 2. `AutoFolder.bat` dosyasina cift tiklayin
 3. Hepsi bu kadar!

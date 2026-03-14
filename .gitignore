@@ -1,0 +1,16 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VS Code
+.vscode/
+
+# PowerShell
+*.ps1xml
+
+# OS
+*.tmp
+*.log
+~$*
